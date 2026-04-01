@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clément PITARD | Portfolio</title>
+    <style>
+        /* Couleurs basées sur ton interface Adobe Portfolio */
+        :root { --bleu-header: #003366; --fond: #ffffff; --texte: #333333; }
+        
+        body { font-family: 'Helvetica', Arial, sans-serif; margin: 0; background: var(--fond); color: var(--texte); line-height: 1.6; }
+        
+        /* Header bleu comme sur tes captures */
+        header { background: var(--bleu-header); color: white; padding: 80px 20px; text-align: center; }
+        h1 { margin: 0; font-size: 2.5rem; text-transform: uppercase; letter-spacing: 3px; }
+        nav { margin-top: 20px; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; opacity: 0.8; transition: 0.3s; }
+        nav a:hover { opacity: 1; }
+
+        .container { max-width: 1100px; margin: 40px auto; padding: 0 20px; }
+        
+        /* Grille de projets aérée */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .card { text-align: center; border-bottom: 1px solid #eee; padding-bottom: 20px; }
+        .card img { width: 100%; height: 200px; object-fit: cover; border-radius: 4px; background: #f0f0f0; }
+        .card h3 { margin: 15px 0 5px; font-size: 1.2rem; }
+        .card p { color: #888; font-size: 0.9rem; margin: 0; }
+
+        footer { text-align: center; padding: 40px; color: #bbb; font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Clément PITARD</h1>
+    <p>Étudiant & Créateur Indépendant</p>
+    <nav>
+        <a href="#projets">Projets</a>
+        <a href="#presentation">Présentation</a>
+        <a href="mailto:tonemail@exemple.com">Contact</a>
+    </nav>
+</header>
+
+<div class="container" id="projets">
+    <div class="grid">
+        <div class="card">
+            <img src="pn-classic.jpg" alt="PN Classic">
+            <h3>Montage Vidéo PN Classic</h3>
+            <p>2023 — Auto-entreprise</p>
+        </div>
+
+        <div class="card">
+            <img src="fosa.jpg" alt="Meeting FOSA">
+            <h3>Photo Meeting FOSA</h3>
+            <p>2023 — Projet Photographie</p>
+        </div>
+
+        <div class="card">
+            <img src="nova.jpg" alt="Nova">
+            <h3>Chef Op Court Métrage "Nova"</h3>
+            <p>2023 — Direction Photo</p>
+        </div>
+
+        <div class="card">
+            <img src="waycy.jpg" alt="Pub Waycy">
+            <h3>Pub Waycy</h3>
+            <p>2024 — Assistant Caméra / Chef Op</p>
+        </div>
+    </div>
+</div>
+
+<footer>
+    &copy; 2026 Clément Pitard. Tous droits réservés.
+</footer>
+
+</body>
+</html>
